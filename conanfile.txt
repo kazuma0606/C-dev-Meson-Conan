@@ -1,0 +1,10 @@
+[requires]
+cjson/1.7.18
+
+[generators]
+MesonToolchain
+PkgConfigDeps
+
+[options]
+
+[imports]

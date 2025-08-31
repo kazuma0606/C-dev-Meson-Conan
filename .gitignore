@@ -1,0 +1,36 @@
+# Meson build directory
+build/
+builddir/
+
+# Conan files
+conandata.yml
+conan.lock
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
